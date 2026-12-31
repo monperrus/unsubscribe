@@ -30,12 +30,15 @@ print(result.status, result.detail)
   Italian and Portuguese.
 - Pages that ask to confirm: it submits a form that has only hidden fields and an unsubscribe button (Customer.io,
   Mailchimp, Salesforce), also inside a frame (Brevo), or follows the only link that says yes (Mailjet).
+- Forms that ask for your address and nothing else, with `--address me@example.org`.
+- Two kinds of pages that need JavaScript: Marketo forms (Cloudflare; needs `--address`) and AliExpress.
+- Mails to send (`mailto:`): it does not send them, but `--json` gives `mail` with `to`, `subject` and `body`.
 
 ## What the answers mean
 
 - `unsubscribed`: the site confirmed it.
 - `submitted`: the site took the request, but the page has no confirmation that this library recognizes.
-- `needs-human`: a choice, an address to type, a login, a page that needs JavaScript, or a mail to send (`mailto:`).
+- `needs-human`: a choice, an address to type (without `--address`), a login, another page that needs JavaScript, or a mail to send (`mailto:`).
 - `failed`: the site gave an error, or the link has expired. Some sites (Brevo) also answer 404 once you are out.
 
 ## Safety
