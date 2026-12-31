@@ -313,3 +313,9 @@ def test_mail_to_send() -> None:
     assert mail_to_send(method) == Mail("sympa@l.example", "SIG a+b", "x")
     result = unsubscribe(method)
     assert result.status is Status.NEEDS_HUMAN and "sympa@l.example" in result.detail
+
+
+def test_myclub_stops_the_invitations() -> None:
+    form = '<form method="post"><button type="submit">Stoppa inbjudningsmejl</button></form>'
+    done = "me@x.example kommer inte längre att få några inbjudningsmejl för aktiviteter."
+    assert unsubscribe(LINK, fetch=Site(form, done)).status is Status.UNSUBSCRIBED

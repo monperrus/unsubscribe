@@ -13,6 +13,7 @@ from urllib.parse import urlsplit
 # parts drop them ("Avregistrera dig har").
 LABEL = re.compile(
     r"unsubscribe|opt[ -]?out|avregistrera|avprenumerera|abmelden|abbestellen|"
+    r"stoppa (?:inbjudnings|nyhets)?(?:mejl|brev)|"
     r"d[ée]sabonner|d[ée]sinscrire|d[ée]sinscription|darse de baja|cancelar suscripci[óo]n|"
     r"afmelden|uitschrijven|disiscri|cancelar (?:a )?inscri[çc][ãa]o",
     re.IGNORECASE,

@@ -32,7 +32,8 @@ _DONE = re.compile(
     r"has been removed|du (?:är|ar) nu avregistrerad|(?:är|ar) avregistrerad|"
     r"du har (?:nu )?avregistrerat dig|"
     r"avregistreringen (?:är|ar) klar|erfolgreich abgemeldet|d[ée]sinscription (?:est )?confirm|"
-    r"kommer inte l(?:ä|a)ngre att f(?:å|a) (?:nyhetsbrev|mejl|e-post|utskick)|"
+    r"kommer inte l(?:ä|a)ngre att f(?:å|a) (?:n(?:å|a)gra )?"
+    r"(?:nyhetsbrev|(?:inbjudnings)?mejl|e-post|utskick)|"
     r"(?:été|ete) d[ée]sinscrit|bent (?:nu )?uitgeschreven",
     re.IGNORECASE,
 )
